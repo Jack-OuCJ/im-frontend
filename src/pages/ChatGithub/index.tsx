@@ -28,11 +28,11 @@ import './index.scss';
 
 export const loginInfo = {
   // Your Application SDKAppID, number type
-  SDKAppID: 0,
+  SDKAppID: 20026622,
   // Your UserID, string type
-  userID: '',
+  userID: 'dev02',
   // Your UserSig, string type
-  userSig: '',
+  userSig: 'eJwtzMEKgkAUheF3ueuQ8dY4JrRoMSRiCOmibTSjXczBRrOG6N0zdXm*A-8HijT3Bm0hAvQYrKZNSpueSppY6YHhcnSqvrQtKYiQMQwCxNn1uyWrIfI55*PDZu2p*ZvgXAjus*3SoGqshvvjdd255GWaTe7cMzU6fshzFt5tmQW1TPBW9KdDTELu4PsDsr0w9g__',
 }
 
 export default function SampleChat() {
